@@ -1,6 +1,3 @@
-from itertools import count
-
-
 def create():
     t = []
     print("Welcome to Movieland!")
@@ -78,7 +75,6 @@ def check_validity(t, c_list):
                 print("This place doesn't exist in this theater.\n" + "try again")
                 c_list[spot] = change_sits()
                 check_validity(t, c_list)
-
     return True
 
 
